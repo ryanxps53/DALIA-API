@@ -16,165 +16,119 @@
   "categorias": [
     {
       "id": 1,
-      "nome": "Bolos de Festa",
-      "identificador": "bolos-de-festa",
-      "imagem": "/images/categories/bolos_de_festa.png"
+      "nome": "Colares",
+      "identificador": "bolos-de-festa"
     },
     {
       "id": 2,
-      "nome": "Tortas Francesas",
-      "identificador": "tortas-francesas",
-      "imagem": "/images/categories/tortas_francesas.png"
+      "nome": "Brincos",
+      "identificador": "tortas-francesas"
     },
     {
       "id": 3,
-      "nome": "Bolos Caseiros",
-      "identificador": "bolos-caseiros",
-      "imagem": "/images/categories/bolos_caseiros.png"
+      "nome": "anéis",
+      "identificador": "bolos-caseiros"
     },
     {
       "id": 4,
-      "nome": "Café",
-      "identificador": "cafe",
-      "imagem": null
-    },
-    {
-      "id": 5,
-      "nome": "Chocolate",
-      "identificador": "chocolate",
-      "imagem": null
-    },
-    {
-      "id": 6,
-      "nome": "Bolo",
-      "identificador": "bolo",
-      "imagem": null
-    },
-    {
-      "id": 7,
-      "nome": "Frutas",
-      "identificador": "frutas",
-      "imagem": null
-    },
-    {
-      "id": 8,
-      "nome": "Pistache",
-      "identificador": "pistache",
-      "imagem": null
+      "nome": "pulseiras",
+      "identificador": "cafe"
     }
   ],
   "produtos": [
     {
       "id": 1,
-      "nome": "Le Grand Chocolat",
-      "descricaoCurta": "Mousse de chocolate belga 70%, praliné de avelãs e biscuit de cacau.",
-      "descricaoLonga": "Camadas de mousse de chocolate belga 70%, praliné de avelãs e biscuit de cacau. Uma opção intensa para quem aprecia chocolate.",
-      "precoPorKg": 185,
+      "nome": "Colar Sol Dourado",
+      "descricaoLonga": "Uma joia que representa a energia, a luz e a beleza do sol. O Colar Sol Dourado possui uma corrente delicada com pequenos detalhes esféricos e um pingente em formato de sol com acabamento dourado e design sofisticado. Uma peça marcante e elegante, perfeita para complementar diferentes estilos e iluminar qualquer ocasião.",
+      "precoPorKg": 200,
       "ativo": true,
-      "imagem": "/images/products/le_grand_chocolat.png",
+      "imagem": "/images/products/colarsoldourado.png",
       "categoriaIds": [
-        1,
-        5,
-        6
+        1
       ]
     },
     {
       "id": 2,
-      "nome": "Opera Éternelle",
-      "descricaoCurta": "O clássico parisiense: café arábica, chocolate amargo e biscuit joconde.",
-      "descricaoLonga": "Um ícone da pâtisserie francesa, o Gâteau Opéra combina camadas de biscuit joconde embebidas em xarope de café, creme de manteiga de café e ganache de chocolate belga 70%.",
-      "precoPorKg": 185,
+      "nome": "Brinco Raio de Sol",
+      "descricaoLonga": "O Brinco Raio de Sol combina elegância e luminosidade em um design inspirado na beleza do sol. Com acabamento dourado, detalhes em pedras brilhantes e um delicado desenho em espiral no centro, a peça transmite sofisticação e personalidade. Seus raios trabalhados e o detalhe de estrela na parte superior criam uma composição única, perfeita para iluminar qualquer produção com charme e delicadeza.",
+      "precoPorKg": 150,
       "ativo": true,
-      "imagem": "/images/products/opera_eternelle.png",
-      "categoriaIds": [
-        2,
-        4,
-        5,
-        6
-      ]
-    },
-    {
-      "id": 3,
-      "nome": "Fraisier Classique",
-      "descricaoCurta": "Morangos frescos, creme leve e massa delicada.",
-      "descricaoLonga": "Uma sobremesa francesa com morangos frescos e creme leve entre camadas macias de massa. Ideal para celebrações.",
-      "precoPorKg": 175,
-      "ativo": true,
-      "imagem": "/images/products/fraisier_classique.png",
-      "categoriaIds": [
-        1,
-        2,
-        6,
-        7
-      ]
-    },
-    {
-      "id": 4,
-      "nome": "Mille Feuille",
-      "descricaoCurta": "Massa folhada crocante e creme de confeiteiro.",
-      "descricaoLonga": "Folhas finas de massa crocante intercaladas com creme de confeiteiro, em uma receita inspirada na tradição francesa.",
-      "precoPorKg": 160,
-      "ativo": true,
-      "imagem": "/images/products/mille_feuille.png",
+      "imagem": "/images/products/brincosraiodesol.png",
       "categoriaIds": [
         2
       ]
     },
     {
-      "id": 5,
-      "nome": "Citron d'Or",
-      "descricaoCurta": "Creme de limão com equilíbrio entre doçura e acidez.",
-      "descricaoLonga": "Sobremesa de limão com creme cítrico e acabamento delicado, pensada para quem prefere sabores frescos.",
-      "precoPorKg": 155,
+      "id": 3,
+      "nome": "Pulseira Aurora Dourada",
+      "descricaoLonga": "A Pulseira Aurora apresenta um design delicado inspirado na beleza e na luminosidade do sol. Com acabamento dourado, possui um elegante detalhe central em formato solar, acompanhado por pedras brilhantes e delicadas curvas que valorizam a peça. Suas pequenas esferas ao longo da corrente acrescentam charme e sofisticação, criando uma joia harmoniosa, perfeita para iluminar o visual com elegância e personalidade.",
+      "precoPorKg": 180,
       "ativo": true,
-      "imagem": "/images/products/citron_d'or.png",
+      "imagem": "/images/products/pulseiraaurora.png",
       "categoriaIds": [
-        2,
-        7
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Anel Solaris",
+      "descricaoLonga": "O Anel Solaris traz a beleza do sol em um design delicado e sofisticado. Com acabamento dourado, apresenta um sol central com uma pedra brilhante ao centro e raios cuidadosamente trabalhados. Nas laterais, pequenos detalhes em formato de estrela complementam a peça, criando uma composição celestial que transmite elegância, brilho e personalidade.",
+      "precoPorKg": 160,
+      "ativo": true,
+      "imagem": "/images/products/anelsolaris.png",
+      "categoriaIds": [
+        4
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Colar Eclipse Dourado",
+      "descricaoLonga": "O Colar Eclipse combina a elegância do dourado com detalhes prateados em uma composição inspirada na energia do sol. Seu pingente central apresenta raios em duas tonalidades e um delicado desenho em espiral, contornado por pedras brilhantes. A corrente com pequenos detalhes esféricos complementa o design, criando uma joia moderna e sofisticada, perfeita para quem busca brilho e originalidade.",
+      "precoPorKg": 390,
+      "ativo": true,
+      "imagem": "/images/products/colardtlsprata.jpg",
+      "categoriaIds": [
+        1,
+        5
       ]
     },
     {
       "id": 6,
-      "nome": "Pistache Royal",
-      "descricaoCurta": "Creme de pistache e camadas macias para ocasiões especiais.",
-      "descricaoLonga": "Bolo de celebração com creme de pistache e camadas leves. O sabor do pistache é o destaque da receita.",
-      "precoPorKg": 195,
+      "nome": "Brinco Solaris",
+      "descricaoLonga": "O Brinco Dualidade Solar une o charme do dourado ao brilho prateado em um design inspirado na energia do sol. Com raios alternados nas duas tonalidades e pedras brilhantes em seus detalhes, a peça apresenta um visual moderno e sofisticado. Seu formato pendente e acabamento delicado criam uma joia marcante, perfeita para iluminar qualquer produção com elegância e personalidade.",
+      "precoPorKg": 300,
       "ativo": true,
-      "imagem": "/images/products/pistache_royal.png",
+      "imagem": "/images/products/brincodtlsprata.jpg",
       "categoriaIds": [
-        1,
-        6,
+        2,
+        6
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Pulseira Celeste",
+      "descricaoLonga": "A Pulseira Harmonia Solar combina o brilho dourado e prateado em um design inspirado na beleza do sol. Seu detalhe central apresenta um delicado sol com pedra brilhante, acompanhado por curvas douradas adornadas com pequenas pedras e estrelas. As esferas em duas tonalidades complementam a corrente, criando uma joia sofisticada e moderna, perfeita para trazer luminosidade e elegância ao visual.",
+      "precoPorKg": 280,
+      "ativo": true,
+      "imagem": "/images/products/pulseiradtlsprata.jpg",
+      "categoriaIds": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Anel Sol de Prata",
+      "descricaoLonga": "O Anel Brilho Celestial combina o dourado e o prateado em um design inspirado na energia do sol. Seu destaque é o delicado sol central, com uma pedra brilhante ao centro e raios em duas tonalidades. Nas laterais, pequenos detalhes em formato de estrela complementam a peça, criando uma joia moderna e sofisticada, perfeita para quem busca elegância e originalidade.",
+      "precoPorKg": 400,
+      "ativo": true,
+      "imagem": "/images/products/aneldtslsprata.jpg",
+      "categoriaIds": [
+        4,
         8
       ]
     }
   ],
-  "avaliacoes": [
-    {
-      "id": 1,
-      "produtoId": 2,
-      "userId": 1,
-      "nomeAutor": "Juliana Mendes",
-      "nota": 9.5,
-      "comentario": "O equilíbrio entre o café e o chocolate é perfeito. A textura é maravilhosa.",
-      "criadoEm": "2026-11-08T14:00:00.000Z"
-    },
-    {
-      "id": 2,
-      "produtoId": 2,
-      "userId": 2,
-      "nomeAutor": "Ana Costa",
-      "nota": 10,
-      "comentario": "Camadas delicadas e sabor marcante. Gostei muito!",
-      "criadoEm": "2026-11-07T16:00:00.000Z"
-    },
-    {
-      "id": 3,
-      "produtoId": 1,
-      "userId": 1,
-      "nomeAutor": "Juliana Mendes",
-      "nota": 9.5,
-      "comentario": "Chocolate intenso e uma apresentação linda.",
-      "criadoEm": "2026-11-06T12:00:00.000Z"
-    }
-  ]
+ 
+  "avaliacoes": []
 }
