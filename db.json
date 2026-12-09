@@ -127,6 +127,33 @@
         4,
         8
       ]
+    },
+
+    {
+      "id": 9,
+      "nome": "Colar pérola lunar",
+      "descricaoLonga": "Colar em prata com design delicado e sofisticado, marcado por detalhes ornamentais em curvas e arabescos que trazem um toque clássico à peça. Suas pedras em tom branco perolado proporcionam um brilho suave e encantador, enquanto o pingente central adiciona destaque e elegância à composição. Uma joia de inspiração romântica, perfeita para quem aprecia acessórios refinados e cheios de personalidade.",
+      "precoPorKg": 119.99,
+      "categoria": "phome", 
+      "ativo": true,
+      "imagem": "/images/products/aneldtslsprata.jpg",
+      "categoriaIds": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Brincos pérola azul",
+      "descricaoLonga": "Brincos em prata com design delicado e sofisticado, combinando pedras em tom branco perolado com detalhes ornamentais em arabescos. Seu formato elegante é realçado por pequenas pedras brilhantes que contornam a parte inferior da peça, criando um contraste sutil e encantador. Uma joia de inspiração clássica, perfeita para acrescentar charme e refinamento a qualquer composição.",
+      "precoPorKg": 69.99,
+      "categoria": "phome", 
+      "ativo": true,
+      "imagem": "/images/products/aneldtslsprata.jpg",
+      "categoriaIds": [
+        4,
+        8
+      ]
     }
   ],
  
