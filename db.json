@@ -13,11 +13,11 @@
       "password": "$2a$10$7JN5tO8llpjLxsW2FfT.mePXYps0deR2R8wHYYMf3lpU.ATOcNy3y"
     }
   ],
-  "categorias": [
+  "categoria": [
     {
       "id": 1,
       "nome": "Colares",
-      "identificador": "bolos-de-festa"
+      "identificador": ""
     },
     {
       "id": 2,
@@ -41,6 +41,7 @@
       "nome": "Colar Sol Dourado",
       "descricaoLonga": "Uma joia que representa a energia, a luz e a beleza do sol. O Colar Sol Dourado possui uma corrente delicada com pequenos detalhes esféricos e um pingente em formato de sol com acabamento dourado e design sofisticado. Uma peça marcante e elegante, perfeita para complementar diferentes estilos e iluminar qualquer ocasião.",
       "precoPorKg": 200,
+      "palavrasChave": ["sol", "dourado", "colar", "pingente"],
       "ativo": true,
       "imagem": "/images/products/colarsoldourado.png",
       "categoriaIds": [
@@ -49,10 +50,11 @@
     },
     {
       "id": 2,
-      "nome": "Brinco Raio de Sol",
+      "nome": "Brincos Raio de Sol",
       "descricaoLonga": "O Brinco Raio de Sol combina elegância e luminosidade em um design inspirado na beleza do sol. Com acabamento dourado, detalhes em pedras brilhantes e um delicado desenho em espiral no centro, a peça transmite sofisticação e personalidade. Seus raios trabalhados e o detalhe de estrela na parte superior criam uma composição única, perfeita para iluminar qualquer produção com charme e delicadeza.",
       "precoPorKg": 150,
       "ativo": true,
+      "palavrasChave":["brincos", "sol"],
       "imagem": "/images/products/brincosraiodesol.png",
       "categoriaIds": [
         2
@@ -64,9 +66,10 @@
       "descricaoLonga": "A Pulseira Aurora apresenta um design delicado inspirado na beleza e na luminosidade do sol. Com acabamento dourado, possui um elegante detalhe central em formato solar, acompanhado por pedras brilhantes e delicadas curvas que valorizam a peça. Suas pequenas esferas ao longo da corrente acrescentam charme e sofisticação, criando uma joia harmoniosa, perfeita para iluminar o visual com elegância e personalidade.",
       "precoPorKg": 180,
       "ativo": true,
+      "palavrasChave": ["pulseira", "dourada"],
       "imagem": "/images/products/pulseiraaurora.png",
       "categoriaIds": [
-        3
+        4
       ]
     },
     {
@@ -75,9 +78,10 @@
       "descricaoLonga": "O Anel Solaris traz a beleza do sol em um design delicado e sofisticado. Com acabamento dourado, apresenta um sol central com uma pedra brilhante ao centro e raios cuidadosamente trabalhados. Nas laterais, pequenos detalhes em formato de estrela complementam a peça, criando uma composição celestial que transmite elegância, brilho e personalidade.",
       "precoPorKg": 160,
       "ativo": true,
+      "palavrasChave": ["anel", "solaris"],
       "imagem": "/images/products/anelsolaris.png",
       "categoriaIds": [
-        4
+        3
       ]
     },
     {
@@ -86,6 +90,7 @@
       "descricaoLonga": "O Colar Eclipse combina a elegância do dourado com detalhes prateados em uma composição inspirada na energia do sol. Seu pingente central apresenta raios em duas tonalidades e um delicado desenho em espiral, contornado por pedras brilhantes. A corrente com pequenos detalhes esféricos complementa o design, criando uma joia moderna e sofisticada, perfeita para quem busca brilho e originalidade.",
       "precoPorKg": 390,
       "ativo": true,
+      "palavrasChave": ["colar", "dourado"],
       "imagem": "/images/products/colardtlsprata.jpg",
       "categoriaIds": [
         1,
@@ -94,10 +99,11 @@
     },
     {
       "id": 6,
-      "nome": "Brinco Solaris",
+      "nome": "Brincos Solaris",
       "descricaoLonga": "O Brinco Dualidade Solar une o charme do dourado ao brilho prateado em um design inspirado na energia do sol. Com raios alternados nas duas tonalidades e pedras brilhantes em seus detalhes, a peça apresenta um visual moderno e sofisticado. Seu formato pendente e acabamento delicado criam uma joia marcante, perfeita para iluminar qualquer produção com elegância e personalidade.",
       "precoPorKg": 300,
       "ativo": true,
+      "palavrasChave": ["brincos", "solaris"],
       "imagem": "/images/products/brincodtlsprata.jpg",
       "categoriaIds": [
         2,
@@ -110,10 +116,10 @@
       "descricaoLonga": "A Pulseira Harmonia Solar combina o brilho dourado e prateado em um design inspirado na beleza do sol. Seu detalhe central apresenta um delicado sol com pedra brilhante, acompanhado por curvas douradas adornadas com pequenas pedras e estrelas. As esferas em duas tonalidades complementam a corrente, criando uma joia sofisticada e moderna, perfeita para trazer luminosidade e elegância ao visual.",
       "precoPorKg": 280,
       "ativo": true,
+      "palavrasChave": ["pulseira", "celeste"],
       "imagem": "/images/products/pulseiradtlsprata.jpg",
       "categoriaIds": [
-        3,
-        7
+        4
       ]
     },
     {
@@ -122,37 +128,74 @@
       "descricaoLonga": "O Anel Brilho Celestial combina o dourado e o prateado em um design inspirado na energia do sol. Seu destaque é o delicado sol central, com uma pedra brilhante ao centro e raios em duas tonalidades. Nas laterais, pequenos detalhes em formato de estrela complementam a peça, criando uma joia moderna e sofisticada, perfeita para quem busca elegância e originalidade.",
       "precoPorKg": 400,
       "ativo": true,
+      "palavrasChave": ["anel", "sol", "prata"],
       "imagem": "/images/products/aneldtslsprata.jpg",
       "categoriaIds": [
-        4,
-        8
+        3
       ]
-    },
+    }
 
+   
+    
+  ],
+
+  "produtosHome": [
     {
-      "id": 9,
+      
+      "id": 1,
       "nome": "Colar pérola lunar",
       "descricaoLonga": "Colar em prata com design delicado e sofisticado, marcado por detalhes ornamentais em curvas e arabescos que trazem um toque clássico à peça. Suas pedras em tom branco perolado proporcionam um brilho suave e encantador, enquanto o pingente central adiciona destaque e elegância à composição. Uma joia de inspiração romântica, perfeita para quem aprecia acessórios refinados e cheios de personalidade.",
       "precoPorKg": 119.99,
-      "categoria": "phome", 
       "ativo": true,
-      "imagem": "/images/products/aneldtslsprata.jpg",
+       "palavrasChave": ["colar", "pérola"],
+      "imagem": "/images/products/colarprata.jpg",
       "categoriaIds": [
-        4,
-        8
+       1
       ]
     },
     {
-      "id": 10,
+      "id": 2,
       "nome": "Brincos pérola azul",
       "descricaoLonga": "Brincos em prata com design delicado e sofisticado, combinando pedras em tom branco perolado com detalhes ornamentais em arabescos. Seu formato elegante é realçado por pequenas pedras brilhantes que contornam a parte inferior da peça, criando um contraste sutil e encantador. Uma joia de inspiração clássica, perfeita para acrescentar charme e refinamento a qualquer composição.",
       "precoPorKg": 69.99,
-      "categoria": "phome", 
       "ativo": true,
-      "imagem": "/images/products/aneldtslsprata.jpg",
+       "palavrasChave": ["brincos", "sol", "prata"],
+      "imagem": "/images/products/brincosprata.jpg",
       "categoriaIds": [
-        4,
-        8
+        2
+      ]
+    },
+     {
+      "id": 3,
+      "nome": "Colar ponto de luz",
+      "descricaoLonga": "Colar longo em prata com design minimalista e elegante, composto por uma corrente delicada que valoriza seu caimento alongado. O pingente central apresenta uma pedra de brilho suave, cuidadosamente envolvida por um aro prateado que realça sua luminosidade. Uma joia discreta e atemporal, perfeita para complementar diferentes estilos com delicadeza e sofisticação.",
+      "precoPorKg": 79.99,
+      "ativo": true,
+       "palavrasChave": ["colar", "luz"],
+      "imagem": "/images/products/colarlongodeprata.jpg",
+      "categoriaIds": [3
+      ]
+    },
+     {
+      "id": 4,
+      "nome": "Colar flocos de neve",
+      "descricaoLonga": "Colar em prata com pingente em formato de floco de neve, delicadamente trabalhado com pedras brilhantes que proporcionam luminosidade e destaque à peça. Seu design inspirado na beleza dos cristais de gelo combina elegância e delicadeza, criando uma composição sofisticada e encantadora. Uma joia especial para quem aprecia acessórios com detalhes marcantes e brilho atemporal.",
+      "precoPorKg": 119.99,
+      "ativo": true,
+       "palavrasChave": ["colar", "flocos"],
+      "imagem": "/images/products/colarflocodeneve.jpg",
+      "categoriaIds": [4
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Anel coração cravejado",
+      "descricaoLonga": "Anel em prata com design delicado e romântico, apresentando um coração vazado como elemento central da peça. Seu aro é adornado por pequenos detalhes cravejados que proporcionam um brilho sutil e elegante, valorizando ainda mais o formato do coração. Uma joia atemporal, perfeita para representar carinho e delicadeza em cada detalhe.",
+      "precoPorKg": 89.99,
+      "ativo": true,
+       "palavrasChave": ["anel", "coração"],
+      "imagem": "/images/products/aneldecoraçaocravejado.jpg",
+      "categoriaIds": [5
       ]
     }
   ],
